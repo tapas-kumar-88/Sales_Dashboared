@@ -83,7 +83,7 @@ This project is an interactive **Mobile Sales Dashboard** built using **Microsof
 ---
 
 ## 👤 Author
-**Tapas Kumar Sahoo**  
+**Tapasha Kumar Sahoo**  
 Aspiring Data Analyst | Power BI | Python | Data Visualization
 
 ---
