@@ -65,7 +65,12 @@ This project is an interactive **Mobile Sales Dashboard** built using **Microsof
 ---
 
 ## 📸 Dashboard Preview
-*(Screenshot included in the repository)*
+
+<img width="1327" height="751" alt="Image" src="https://github.com/user-attachments/assets/5042130f-0221-4e89-8041-787e35676e87" />
+
+
+
+<img width="1327" height="746" alt="Image" src="https://github.com/user-attachments/assets/386ca1f4-2d40-4b0d-aaaf-51a011a5a56c" />
 
 ---
 
